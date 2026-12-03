@@ -1,0 +1,1 @@
+{"text": "{\n  \"can_answer\": false,\n  \"code\": \"\",\n  \"explanation\": \"\",\n  \"assumptions\": [],\n  \"reason\": \"У наданих таблицях (users, events, subscriptions) відсутні дані про погоду.\"\n}"}

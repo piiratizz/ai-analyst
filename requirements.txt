@@ -1,0 +1,7 @@
+pandas>=2.1
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+tabulate>=0.9        # DataFrame.to_markdown()
+jupyter>=1.0         # для demo/AI_Analyst_Demo.ipynb
+pytest>=8.0          # тести (необов'язково)
